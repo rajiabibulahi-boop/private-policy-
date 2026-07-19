@@ -1,16 +1,153 @@
-import telebot
-import os
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Habeeb | Gamer & Developer</title>
 
-TOKEN = os.getenv("BOT_TOKEN")
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,Helvetica,sans-serif;
+        }
 
-bot = telebot.TeleBot(TOKEN)
+        body{
+            background:#0f172a;
+            color:white;
+        }
 
-@bot.message_handler(commands=['start'])
-def start(message):
-    bot.reply_to(message, "Bot is online ✅")
+        header{
+            background:linear-gradient(135deg,#00c6ff,#0072ff);
+            padding:60px 20px;
+            text-align:center;
+        }
 
-@bot.message_handler(func=lambda message: True)
-def reply(message):
-    bot.reply_to(message, "You said: " + message.text)
+        header h1{
+            font-size:3rem;
+        }
 
-bot.infinity_polling()
+        header p{
+            margin-top:10px;
+            font-size:1.2rem;
+        }
+
+        section{
+            max-width:900px;
+            margin:auto;
+            padding:40px 20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:25px;
+            border-radius:15px;
+            margin-bottom:25px;
+            box-shadow:0 0 15px rgba(0,0,0,.3);
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:15px;
+        }
+
+        a{
+            color:#38bdf8;
+            text-decoration:none;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:12px 25px;
+            background:#38bdf8;
+            color:white;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#0ea5e9;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#020617;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>👑 King Habeeb</h1>
+    <p>Professional Free Fire Gamer | Developer</p>
+</header>
+
+<section>
+
+<div class="card">
+    <h2>About Me</h2>
+    <p>
+        Hi! I'm <strong>Habeeb</strong>, also known as
+        <strong>King Habeeb</strong>. I'm passionate about gaming,
+        especially Free Fire, where I continuously improve my skills
+        and compete with players from around the world.
+        Besides gaming, I'm also a developer who enjoys creating
+        websites and learning new technologies.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Gaming</h2>
+    <p>
+        🎮 Professional Free Fire Player<br>
+        🔥 Skilled in Ranked Matches, Clash Squad, and Custom Rooms.<br>
+        💯 Always ready for new challenges.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Developer</h2>
+    <p>
+        I create websites and enjoy building modern, responsive,
+        and user-friendly web projects using HTML, CSS, and JavaScript.
+    </p>
+</div>
+
+<div class="card">
+    <h2>Contact Me</h2>
+
+    <p><strong>WhatsApp:</strong>
+        <a href="https://wa.me/2348104879959">
+            +2348104879959
+        </a>
+    </p>
+
+    <br>
+
+    <p><strong>TikTok:</strong>
+        <a href="https://www.tiktok.com/@habeeb_play_all_games">
+            @habeeb_play_all_games
+        </a>
+    </p>
+
+    <br>
+
+    <p><strong>Username:</strong> king-habeeb</p>
+
+    <a class="btn" href="https://wa.me/2348104879959">
+        Chat on WhatsApp
+    </a>
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 King Habeeb | Professional Gamer & Developer</p>
+</footer>
+
+</body>
+</html>
